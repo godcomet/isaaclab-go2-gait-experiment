@@ -1,0 +1,3 @@
+results/logs/
+media/*.log
+__pycache__/
